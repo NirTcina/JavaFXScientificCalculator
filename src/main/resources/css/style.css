@@ -1,0 +1,76 @@
+.root {
+    -fx-background-color: #171a21;
+    -fx-font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+
+.display {
+    -fx-background-color: #202631;
+}
+
+.heading {
+    -fx-text-fill: #8d9bad;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 1.5px;
+}
+
+.expression {
+    -fx-text-fill: #aab5c5;
+    -fx-font-size: 17px;
+    -fx-alignment: center-right;
+    -fx-text-alignment: right;
+    -fx-min-height: 30px;
+}
+
+.result {
+    -fx-text-fill: #f3f6fb;
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-alignment: center-right;
+    -fx-text-alignment: right;
+    -fx-min-height: 48px;
+}
+
+.keypad {
+    -fx-background-color: #171a21;
+}
+
+.button {
+    -fx-background-color: #292f3a;
+    -fx-text-fill: #edf1f7;
+    -fx-font-size: 17px;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+    -fx-max-width: Infinity;
+    -fx-max-height: Infinity;
+}
+
+.button:hover {
+    -fx-background-color: #394353;
+}
+
+.button:pressed {
+    -fx-background-color: #4b596d;
+}
+
+.button.utility {
+    -fx-background-color: #414b5a;
+    -fx-text-fill: #ffffff;
+}
+
+.button.function {
+    -fx-background-color: #263b50;
+    -fx-text-fill: #8fc8ff;
+}
+
+.button.operator {
+    -fx-background-color: #34465a;
+    -fx-text-fill: #a9d4ff;
+    -fx-font-size: 21px;
+}
+
+.button.equals {
+    -fx-background-color: #2879bd;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
