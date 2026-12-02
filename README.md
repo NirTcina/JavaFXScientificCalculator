@@ -34,7 +34,7 @@ mvn javafx:run
 ```text
 src/main/java/
 ├── module-info.java
-└── com/tsuneyo/calculator/
+└── com/tsuneyo/scical/
     ├── Main.java
     ├── controller/
     │   └── MainController.java
